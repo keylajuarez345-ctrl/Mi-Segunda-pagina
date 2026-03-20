@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Temperatura - Jardinería</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f9f4;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #2c3e50;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f1c40f;
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-top: 20px;
+        }
+
+        .contenedor {
+            background: white;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            font-size: 18px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            background: #27ae60;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #219150;
+        }
+
+        .resultado {
+            margin-top: 15px;
+            font-size: 20px;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="galeria.html">Galeria</a>
+    <a href="temperatura.html">Temperatura</a>
+</nav>
+
+<h1>🌡️ Convertidor de Celsius a Fahrenheit 🌿</h1>
+
+<div class="contenedor">
+    <input type="number" id="celsius" placeholder="Ingresa grados Celsius">
+
+    <br>
+
+    <button onclick="convertir()">Convertir</button>
+
+    <div class="resultado" id="resultado"></div>
+</div>
+
+<script>
+    function convertir() {
+        let c = document.getElementById("celsius").value;
+        let f = (c * 9/5) + 32;
+
+        document.getElementById("resultado").innerHTML =
+            c + " °C = " + f.toFixed(2) + " °F";
+    }
+</script>
+
+</body>
+</html>
